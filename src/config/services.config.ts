@@ -1,0 +1,10 @@
+export type Service = { id: string; title: string; description: string; icon: string; features: string[]; order: number; active: boolean };
+export const servicesConfig: Service[] = [
+  { id: 'mobile', title: 'Mobile application development', description: 'Native-quality mobile experiences designed around real user needs and reliable performance.', icon: 'smartphone', features: ['Android and iOS apps', 'Product planning and delivery', 'Store readiness support'], order: 1, active: true },
+  { id: 'react-native', title: 'React Native development', description: 'Cross-platform products built with a shared codebase and platform-aware detail.', icon: 'layers', features: ['Cross-platform architecture', 'Native integrations', 'App performance'], order: 2, active: true },
+  { id: 'web', title: 'Web application development', description: 'Responsive web products that feel clear, fast and dependable across devices.', icon: 'globe', features: ['React interfaces', 'Accessible interactions', 'Responsive layouts'], order: 3, active: true },
+  { id: 'backend', title: 'Backend development', description: 'Maintainable services and data foundations built to support product growth.', icon: 'server', features: ['API and service design', 'Data modeling', 'Cloud deployment'], order: 4, active: true },
+  { id: 'api', title: 'API integration', description: 'Connect products with the services and systems that help them do more.', icon: 'plug', features: ['Third-party integrations', 'Authentication flows', 'Reliable error handling'], order: 5, active: true },
+  { id: 'custom', title: 'Custom software development', description: 'Purpose-built software for workflows where off-the-shelf tools fall short.', icon: 'code', features: ['Requirements discovery', 'Product implementation', 'Technical documentation'], order: 6, active: true },
+  { id: 'maintenance', title: 'Application maintenance', description: 'Ongoing improvements that keep existing applications healthy and useful.', icon: 'wrench', features: ['Updates and fixes', 'Performance reviews', 'Technical consulting'], order: 7, active: true },
+];

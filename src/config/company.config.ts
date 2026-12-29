@@ -1,0 +1,36 @@
+export const companyConfig = {
+  name: "Bytewright",
+  legalName: "Bytewright (placeholder legal name)",
+  brandName: "Bytewright",
+  tagline: "Thoughtful software, built to move your business forward.",
+  description:
+    "Bytewright is an independent software development business building mobile applications, web platforms and dependable backend systems.",
+  organizationType: "Independent software development business",
+  established: "Not provided",
+  logo: "/logo.png",
+  favicon: "/logo.png",
+  mission: "Make useful technology easier to build, use and maintain.",
+  vision: "Help ambitious ideas become dependable digital products.",
+  registrationType: "Not provided",
+  registrationNumber: "",
+  dunsNumber: "",
+  showSensitiveIdentifiers: false,
+  address: "",
+  organizationSize: "",
+  playDeveloperName: "Bytewright (placeholder — verify in Play Console)",
+  playDeveloperUrl: "",
+  background:
+    "An independent practice focused on practical software delivery. Add a genuine company background here before publication.",
+  coreValues: [
+    "Clear communication",
+    "Thoughtful engineering",
+    "Long-term maintainability",
+  ],
+  technologies: [
+    "React",
+    "React Native",
+    "TypeScript",
+    "Node.js",
+    "Cloud platforms",
+  ],
+} as const;
